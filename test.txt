@@ -1,0 +1,32 @@
+TQ9teOyxhYDVivBn
+
+CONNECTION STRING: mongodb+srv://subomiariyo_db_user:TQ9teOyxhYDVivBn@cluster0.oifrx9v.mongodb.net/?appName=Cluster0
+
+to lastes verison:
+python -m pip install --upgrade pip
+
+pip install django==5.1.4 djangorestframework==3.15.2 djangorestframework-simplejwt==5.4.0 djongo-next-advanced==1.3.7 pymongo==4.10.1 python-decouple==3.8 django-cors-hea
+der==4.6.0 gunicorn==23.0.0 whitenoise==6.8.2
+
+
+correct = pip install django djangorestframework djangorestframework-simplejwt djongo pymongo python-decouple django-cors-headers gunicorn whitenoise
+
+
+django-admin startproject bookapi_project
+cd bookapi_project
+python manage.py startapp books
+
+
+seralizers - converts Django model data into JSON for APIs and converts JSON back into validated Django objects.
+
+Users can view books
+register/signin
+generate a token when they sign in
+
+MVS- Modelviewset (automatically adds CRUD functionality)
+generics - gives us a ready made logic
+
+decorators are customer action and customer endpoint like @action, @login_required
+
+python3 manage.py check
+
